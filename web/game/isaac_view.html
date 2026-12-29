@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Match · RTX stage view</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05030c; color: #eee; font: 14px "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+  video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; pointer-events: none; }
+  video.mirror { transform: scaleX(-1); }
+  #info { position: fixed; left: 10px; top: 8px; background: rgba(0,0,0,.55); padding: 6px 10px; border-radius: 8px; white-space: pre; }
+</style></head>
+<body>
+<video id="isaacVideo" autoplay playsinline muted></video>
+<audio id="isaacAudio" autoplay></audio>
+<div id="info">connecting…</div>
+<script type="module">
+// Shows the Isaac Sim stage stream (groove.stage, WebRTC through NVIDIA's ov-web-rtc library).
+//   /static/game/isaac_view.html[?host=<server>&signal=49300&media=48300&mirror=1]
+import { AppStreamer, StreamType, LogLevel } from "../vendor/ov-web-rtc/ov-web-rtc.js";
+const q = new URLSearchParams(location.search);
+const host = q.get("host") || location.hostname;
+const info = document.getElementById("info");
+const S = window.__isaac = { status: "connecting", stats: null, events: [], errors: [] };
+if (q.get("mirror") === "1") document.getElementById("isaacVideo").classList.add("mirror");
+const stream = new AppStreamer();
+const show = () => { info.textContent = `${S.status}` + (S.stats ? `\n${S.stats.fps} fps · ${S.stats.streamingResolutionWidth}×${S.stats.streamingResolutionHeight} · rtt ${S.stats.rtd} ms · decode ${S.stats.avgDecodeTime} ms · ${S.stats.currentBitrate} Mbit/s` : ""); };
+try {
+  await stream.connect({
+    streamSource: StreamType.DIRECT, logLevel: LogLevel.WARN,
+    streamConfig: {
+      signalingServer: host, signalingPort: +(q.get("signal") || 49300), mediaServer: host, mediaPort: +(q.get("media") || 48300),
+      width: +(q.get("w") || 1920), height: +(q.get("h") || 1080), fps: 60, videoElementId: "isaacVideo", audioElementId: "isaacAudio",
+      autoLaunch: true, cursor: "free", maxReconnects: 20, reconnectDelay: 1500,
+      onStart: (e) => { S.events.push(["start", e.status]); if (e.status === "success") S.status = "streaming"; else if (e.status === "error") { S.status = "error"; S.errors.push(e.info || e); } show(); },
+      onStop: (e) => { S.status = "stopped"; S.events.push(["stop", e.status]); show(); },
+      onTerminate: (e) => { S.status = "terminated"; show(); },
+      onUpdate: (e) => { S.events.push(["update", e.status]); },
+      onStreamStats: (m) => { S.stats = m.data && m.data.stats || m.stats || null; show(); },
+    },
+  });
+} catch (e) { S.status = "error"; S.errors.push(String(e && e.message || e)); show(); }
+</script>
+</body></html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Match · GPU</title>
+<link rel="stylesheet" href="play.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo"><span class="g1">GROOVE</span><span class="g2">MATCH</span></div>
+    <div class="tag">Dance game · one camera · <span id="engName">pose</span> on the GPU · RTX stage</div>
+  </header>
+
+  <section class="cards">
+    <div class="card" id="cCam"><div class="k">Camera</div><div class="v">…</div><div class="s"></div></div>
+    <div class="card" id="cPose"><div class="k">Pose (GPU)</div><div class="v">…</div><div class="s"></div></div>
+    <div class="card" id="cStage"><div class="k">RTX stage</div><div class="v">…</div><div class="s"></div></div>
+    <div class="card" id="cYou"><div class="k">You</div><div class="v">…</div><div class="s"></div></div>
+  </section>
+
+  <section class="who">
+    <label>Player name <input id="player" list="players" maxlength="24" autocomplete="off" placeholder="type your name"></label>
+    <datalist id="players"></datalist>
+    <div id="playerInfo"></div>
+  </section>
+
+  <section class="opts">
+    <label>Your avatar <select id="avatar"></select></label>
+    <input type="checkbox" id="fan" hidden>
+    <label>On the RTX stage <select id="rtx"><option value="">my avatar</option></select></label>
+    <label>Venue <select id="venue"><option value="auto">Auto (changes with the tier)</option></select></label>
+    <label>Round <select id="secs"><option value="30">30 s</option><option value="48" selected>48 s</option>
+      <option value="72">72 s</option><option value="96">96 s</option></select></label>
+    <label>Guide <select id="layout"><option value="ghost">over me</option><option value="side">beside me</option></select></label>
+    <label>Graphics <select id="render"><option value="isaac">RTX stage (GPU)</option><option value="browser">browser</option></select></label>
+  </section>
+
+  <button id="play" disabled>PLAY</button>
+  <div class="next">PLAY opens the categories: pick one to dance. Your dance videos are there too (My dances).</div>
+  <div id="why"></div>
+
+  <section id="board" class="lists"><div><h3>Leaderboard</h3><ol id="lb"></ol></div>
+    <div><h3>Songs for the steps</h3><div id="songs"></div></div></section>
+
+  <footer>
+    Stand 2.5–3.5 m from the camera, facing it, head to feet in view. In the game: raise both hands to start, one hand
+    to browse; F11 for full screen. Only this camera is used; poses come from the GPU pose engine, the stage is drawn
+    by Isaac Sim (RTX) and streamed here.
+  </footer>
+</main>
+<script type="module" src="play.js"></script>
+</body></html>

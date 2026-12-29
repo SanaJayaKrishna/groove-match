@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+recordings/
+data/
+# NVIDIA WebRTC streaming library (proprietary NVIDIA licence): fetched by tools/fetch_ov_web_rtc.py, not in git
+web/vendor/ov-web-rtc/
+
+# fetched by tools/fetch_assets.py (not redistributable), local build inputs
+web/avatars/*.glb
+web/avatars/*.vrm
+web/avatars/*.fbx
+docker/wheels/

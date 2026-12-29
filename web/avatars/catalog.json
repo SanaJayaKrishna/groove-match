@@ -1,0 +1,23 @@
+{
+  "_about": "Avatars offered on the Avatar page, in this order. Any other .glb, .vrm or .fbx file put in this folder is offered too (group 'Added'). Rigs: Mixamo bone names (any prefix) or a VRM humanoid. Thumbnails: thumbs/<id>.jpg.",
+  "avatars": [
+    {"id": "male_soldier", "label": "Soldier", "group": "Male", "file": "male_soldier.glb",
+     "credit": "Mixamo character (Adobe), from the three.js examples", "licence": "Mixamo terms: free to use in projects"},
+    {"id": "male_big_vegas", "label": "Big Vegas", "group": "Male", "file": "male_big_vegas.glb",
+     "credit": "Mixamo character (Adobe), from the Babylon.js assets", "licence": "Mixamo terms: free to use in projects"},
+    {"id": "female_michelle", "label": "Michelle", "group": "Female", "file": "female_michelle.glb",
+     "credit": "Mixamo character (Adobe), from the three.js examples", "licence": "Mixamo terms: free to use in projects"},
+    {"id": "female_vroid_sample", "label": "VRoid girl (anime)", "group": "Female", "file": "female_vroid_sample.vrm",
+     "credit": "VRM1_Constraint_Twist_Sample, (c) 2022 pixiv Inc.", "licence": "VRM Public License 1.0: anyone, commercial use allowed"},
+    {"id": "female_seed_san", "label": "Seed-san (anime)", "group": "Female", "file": "female_seed_san.vrm",
+     "credit": "Seed-san model by VirtualCast, Inc.", "licence": "VRM Public License 1.0: anyone, commercial use allowed, credit required"},
+    {"id": "female_hv_girl", "label": "HV Girl (cartoon)", "group": "Female", "file": "female_hv_girl.glb",
+     "credit": "HVGirl, Babylon.js assets", "licence": "CC BY 4.0"},
+    {"id": "robot_x_bot", "label": "X Bot (robot)", "group": "Other", "file": "robot_x_bot.glb",
+     "credit": "Mixamo character (Adobe), from the three.js examples", "licence": "Mixamo terms: free to use in projects"},
+    {"id": "other_white_clown", "label": "White clown", "group": "Other", "file": "other_white_clown.glb",
+     "credit": "Mixamo character (Adobe), from the Babylon.js assets", "licence": "Mixamo terms: free to use in projects"},
+    {"id": "other_goblin", "label": "Goblin", "group": "Other", "file": "other_goblin.glb",
+     "credit": "Mixamo character (Adobe), from the Babylon.js assets", "licence": "Mixamo terms: free to use in projects"}
+  ]
+}

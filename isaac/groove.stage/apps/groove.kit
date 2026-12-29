@@ -1,0 +1,54 @@
+# Groove Match stage: Isaac Sim (base experience) + WebRTC livestream + the stage extension, no editor UI.
+# Start (in the Isaac Sim container):  /isaac-sim/kit/kit <this file> --no-window --portable-root /workspace/groove_kit
+[package]
+title = "Groove Match stage"
+description = "Isaac Sim renderer for the Groove Match dance game, streamed over WebRTC"
+version = "0.1.0"
+keywords = ["app"]
+
+[dependencies]
+"isaacsim.exp.base" = {}
+"omni.kit.livestream.app" = {}
+"omni.kit.livestream.messaging" = {}
+"groove.stage" = {}
+
+[settings.app]
+name = "Groove Match stage"
+version = "0.1.0"
+vulkan = true
+enableDeveloperWarnings = false
+asyncRendering = true             # render in parallel with the main loop (Isaac Sim turns this off for data capture)
+asyncRenderingLowLatency = true
+
+[settings]
+omni.replicator.asyncRendering = true
+
+[settings.app.exts.folders]
+'++' = ["/isaac-sim/apps", "/isaac-sim/exts", "/isaac-sim/extscache", "/isaac-sim/extsUser", "/isaac-sim/extsDeprecated"]
+
+[settings.app.window]
+hideUi = true
+title = "Groove Match stage"
+drawMouse = false
+width = 1920
+height = 1080
+
+[settings.app.livestream]
+allowResize = true
+
+[settings.exts."omni.kit.livestream.app"]
+primaryStream.signalPort = 49300
+primaryStream.streamPort = 48300
+primaryStream.allowDynamicResize = true
+primaryStream.streamType = "webrtc"
+
+[settings.exts."omni.services.livestream.session"]
+quitOnSessionEnded = false
+
+[settings.exts."groove.stage"]
+dev_port = 8641
+
+[settings.rtx]
+raytracing.fractionalCutoutOpacity = true
+translucency.enabled = true
+reflections.enabled = true

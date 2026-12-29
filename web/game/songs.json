@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "about": "Each step's song: the official YouTube upload (yt), its tempo (bpm) and the time in that video of the hook (beat, seconds: where the step's first beat lands). Played in YouTube's embedded player, kept visible as YouTube's terms require. Checked to play embedded (pages opened by name, not by IP). approx: the start is from synced lyrics / most-replayed data, not beat-exact: tap it in on songs.html (changes go to data/audio/songs.json).",
+ "songs": {
+  "bhangra_shoulders": {
+   "yt": "eZ2PtEx9-ls",
+   "title": "Tunak Tunak Tun",
+   "artist": "Daler Mehndi",
+   "channel": "Daler Mehndi",
+   "bpm": 150,
+   "beat": 27.0,
+   "approx": true
+  },
+  "thumka": {
+   "yt": "udra3Mfw2oo",
+   "title": "London Thumakda",
+   "artist": "Labh Janjua, Sonu Kakkar, Neha Kakkar",
+   "channel": "T-Series",
+   "bpm": 140,
+   "beat": 32.0,
+   "approx": true
+  },
+  "nagin": {
+   "yt": "eUSlsS_SkWA",
+   "title": "Man Dole Mera Tan Dole",
+   "artist": "Lata Mangeshkar",
+   "channel": "Saregama Music",
+   "bpm": 107,
+   "beat": 5.0,
+   "approx": true
+  },
+  "disco_point": {
+   "yt": "fNFzfwLM72c",
+   "title": "Stayin' Alive",
+   "artist": "Bee Gees",
+   "channel": "Bee Gees",
+   "bpm": 104,
+   "beat": 36.0,
+   "approx": true
+  },
+  "macarena": {
+   "yt": "zWaymcVmJ-A",
+   "title": "Macarena (Bayside Boys Remix)",
+   "artist": "Los del Río",
+   "channel": "Los del Rio",
+   "bpm": 103,
+   "beat": 41.0,
+   "approx": true
+  },
+  "ymca": {
+   "yt": "CS9OO0S5w2k",
+   "title": "Y.M.C.A.",
+   "artist": "Village People",
+   "channel": "Village People",
+   "bpm": 126,
+   "beat": 44.0,
+   "approx": true
+  },
+  "jamal_kudu": {
+   "yt": "PmdyY38g6Rg",
+   "title": "Jamal Kudu",
+   "artist": "Harshavardhan Rameshwar",
+   "channel": "T-Series",
+   "bpm": 121,
+   "beat": 32.0,
+   "approx": true
+  },
+  "chaiyya": {
+   "yt": "lZLxjLYyhYQ",
+   "title": "Chaiyya Chaiyya",
+   "artist": "Sukhwinder Singh, Sapna Awasthi",
+   "channel": "Ishtar Music",
+   "bpm": 90,
+   "beat": 55.0,
+   "approx": true
+  },
+  "thaggede_le": {
+   "yt": "pHHig1XBML0",
+   "title": "Eyy Bidda Idhi Naa Adda",
+   "artist": "Nakash Aziz",
+   "channel": "Aditya Music",
+   "bpm": 87,
+   "beat": 66.0,
+   "approx": true
+  },
+  "lungi": {
+   "yt": "69CEiHfS_mc",
+   "title": "Lungi Dance",
+   "artist": "Yo Yo Honey Singh",
+   "channel": "T-Series",
+   "bpm": 164,
+   "beat": 50.0,
+   "approx": true
+  },
+  "srivalli": {
+   "yt": "5IEbR79kBPY",
+   "title": "Srivalli",
+   "artist": "Sid Sriram",
+   "channel": "Aditya Music",
+   "bpm": 107,
+   "beat": 43.0,
+   "approx": true
+  },
+  "kala_chashma": {
+   "yt": "k4yXQkG2s1E",
+   "title": "Kala Chashma",
+   "artist": "Badshah, Neha Kakkar, Amar Arshi",
+   "channel": "Zee Music Company",
+   "bpm": 106,
+   "beat": 36.0,
+   "approx": true
+  },
+  "twist": {
+   "yt": "-CCgDvUM4TM",
+   "title": "The Twist",
+   "artist": "Chubby Checker",
+   "channel": "Chubby Checker",
+   "bpm": 157,
+   "beat": 6.0,
+   "approx": true
+  },
+  "floss": {
+   "yt": "Z18eMqK9BMM",
+   "title": "Swish Swish",
+   "artist": "Katy Perry ft. Nicki Minaj",
+   "channel": "Katy Perry",
+   "bpm": 120,
+   "beat": 59.0,
+   "approx": true
+  },
+  "saami": {
+   "yt": "C70GJYVoZ4Y",
+   "title": "Saami Saami",
+   "artist": "Mounika Yadav",
+   "channel": "Aditya Music",
+   "bpm": 140,
+   "beat": 8.0,
+   "approx": true
+  },
+  "jimikki": {
+   "yt": "FXiaIH49oAU",
+   "title": "Entammede Jimikki Kammal",
+   "artist": "Vineeth Sreenivasan, Ranjith Unni",
+   "channel": "Sony Music Malayalam",
+   "bpm": 120,
+   "beat": 8.0,
+   "approx": true
+  },
+  "garba": {
+   "yt": "Tfjoyp0g5HA",
+   "title": "Dholi Taro Dhol Baaje",
+   "artist": "Kavita Krishnamurthy, Vinod Rathod",
+   "channel": "T-Series Bollywood Classics",
+   "bpm": 136,
+   "beat": 139.0,
+   "approx": true
+  },
+  "whip_nae": {
+   "yt": "vjW8wmF5VWc",
+   "title": "Watch Me (Whip/Nae Nae)",
+   "artist": "Silentó",
+   "channel": "Silentó",
+   "bpm": 140,
+   "beat": 28.0,
+   "approx": true
+  },
+  "naatu_naatu": {
+   "yt": "pBVtSwb5G7M",
+   "title": "Naatu Naatu",
+   "artist": "Rahul Sipligunj, Kaala Bhairava",
+   "channel": "T-Series Telugu",
+   "bpm": 160,
+   "beat": 30.0,
+   "approx": true
+  },
+  "gangnam": {
+   "yt": "9bZkp7q19f0",
+   "title": "Gangnam Style",
+   "artist": "PSY",
+   "channel": "officialpsy",
+   "bpm": 132,
+   "beat": 66.0,
+   "approx": true
+  },
+  "running_man": {
+   "yt": "rog8ou-ZepE",
+   "title": "Ice Ice Baby",
+   "artist": "Vanilla Ice",
+   "channel": "Vanilla Ice",
+   "bpm": 116,
+   "beat": 19.0,
+   "approx": true
+  },
+  "vaathi": {
+   "yt": "vxzfsBDx590",
+   "title": "Vaathi Coming",
+   "artist": "Anirudh Ravichander, Gana Balachandar",
+   "channel": "Sony Music South",
+   "bpm": 165,
+   "beat": 25.0,
+   "approx": true
+  },
+  "arabic_kuthu": {
+   "yt": "8FAUEv_E_xQ",
+   "title": "Arabic Kuthu - Halamithi Habibo",
+   "artist": "Anirudh Ravichander, Jonita Gandhi",
+   "channel": "Sun TV",
+   "bpm": 124,
+   "beat": 41.0,
+   "approx": true
+  },
+  "thriller": {
+   "yt": "sO4vI8P88NM",
+   "title": "Thriller",
+   "artist": "Michael Jackson",
+   "channel": "Michael Jackson - Topic",
+   "bpm": 118,
+   "beat": 90.0,
+   "approx": true
+  },
+  "malhari": {
+   "yt": "sRlA7JWTj04",
+   "title": "Malhari",
+   "artist": "Vishal Dadlani",
+   "channel": "Sony Music India",
+   "bpm": 115,
+   "beat": 26.0,
+   "approx": true
+  },
+  "bhangra_jump": {
+   "yt": "cAtpvJdIiM0",
+   "title": "Mundian To Bach Ke",
+   "artist": "Panjabi MC",
+   "channel": "Panjabi MC",
+   "bpm": 98,
+   "beat": 36.0,
+   "approx": true
+  },
+  "shuffle": {
+   "yt": "zIh5AHxh-Ok",
+   "title": "Party Rock Anthem",
+   "artist": "LMFAO ft. Lauren Bennett, GoonRock",
+   "channel": "LMFAO",
+   "bpm": 130,
+   "beat": 134.0,
+   "approx": true
+  },
+  "bhangra_pump": {
+   "yt": "KTE6S-Pmhpw",
+   "title": "Ho Jayegi Balle Balle",
+   "artist": "Daler Mehndi",
+   "channel": "Sony Music India",
+   "bpm": 142,
+   "beat": 57.0,
+   "approx": true
+  },
+  "dandiya": {
+   "yt": "asYxxtiWUyw",
+   "title": "Chogada",
+   "artist": "Darshan Raval, Asees Kaur",
+   "channel": "T-Series",
+   "bpm": 126,
+   "beat": 83.0,
+   "approx": true
+  },
+  "teenmaar_jump": {
+   "yt": "T4H8FT3ZNWQ",
+   "title": "Dhoom Dhaam Dhosthaan",
+   "artist": "Rahul Sipligunj",
+   "channel": "Saregama Telugu",
+   "bpm": 97,
+   "beat": 148.0,
+   "approx": true
+  },
+  "pop_groove": {
+   "yt": "X1ijvN7ADt4",
+   "title": "More Bounce to the Ounce",
+   "artist": "Zapp",
+   "channel": "Rhino",
+   "bpm": 105,
+   "beat": 63.0,
+   "approx": true
+  },
+  "lock_point": {
+   "yt": "6KjMn-OOVHg",
+   "title": "Sex Machine (Part 1)",
+   "artist": "James Brown",
+   "channel": "James Brown",
+   "bpm": 108,
+   "beat": 15.0,
+   "approx": true
+  },
+  "lock_kick": {
+   "yt": "6KjMn-OOVHg",
+   "title": "Sex Machine (Part 1)",
+   "artist": "James Brown",
+   "channel": "James Brown",
+   "bpm": 108,
+   "beat": 23.89,
+   "approx": true
+  },
+  "lock_jump": {
+   "yt": "6KjMn-OOVHg",
+   "title": "Sex Machine (Part 1)",
+   "artist": "James Brown",
+   "channel": "James Brown",
+   "bpm": 108,
+   "beat": 32.78,
+   "approx": true
+  },
+  "house_jack": {
+   "yt": "_KztNIg4cvE",
+   "title": "Gypsy Woman (She's Homeless)",
+   "artist": "Crystal Waters",
+   "channel": "Crystal Waters",
+   "bpm": 120,
+   "beat": 36.0,
+   "approx": true
+  },
+  "jazz_groove": {
+   "yt": "VCLxJd1d84s",
+   "title": "Buttons",
+   "artist": "The Pussycat Dolls ft. Snoop Dogg",
+   "channel": "The Pussycat Dolls",
+   "bpm": 105,
+   "beat": 20.0,
+   "approx": true
+  },
+  "la_bounce": {
+   "yt": "_CL6n0FJZpk",
+   "title": "Still D.R.E.",
+   "artist": "Dr. Dre ft. Snoop Dogg",
+   "channel": "Dr. Dre",
+   "bpm": 93,
+   "beat": 24.0,
+   "approx": true
+  },
+  "la_step": {
+   "yt": "_CL6n0FJZpk",
+   "title": "Still D.R.E.",
+   "artist": "Dr. Dre ft. Snoop Dogg",
+   "channel": "Dr. Dre",
+   "bpm": 93,
+   "beat": 34.32,
+   "approx": true
+  },
+  "hiphop_kick": {
+   "yt": "7RtvxKtXBao",
+   "title": "Rump Shaker",
+   "artist": "Wreckx-N-Effect",
+   "channel": "Wreckx-N-Effect - Topic",
+   "bpm": 103,
+   "beat": 6.0,
+   "approx": true
+  },
+  "hiphop_reach": {
+   "yt": "7RtvxKtXBao",
+   "title": "Rump Shaker",
+   "artist": "Wreckx-N-Effect",
+   "channel": "Wreckx-N-Effect - Topic",
+   "bpm": 103,
+   "beat": 15.32,
+   "approx": true
+  },
+  "cross_kicks": {
+   "yt": "7RtvxKtXBao",
+   "title": "Rump Shaker",
+   "artist": "Wreckx-N-Effect",
+   "channel": "Wreckx-N-Effect - Topic",
+   "bpm": 103,
+   "beat": 24.64,
+   "approx": true
+  },
+  "hiphop_footwork": {
+   "yt": "7RtvxKtXBao",
+   "title": "Rump Shaker",
+   "artist": "Wreckx-N-Effect",
+   "channel": "Wreckx-N-Effect - Topic",
+   "bpm": 103,
+   "beat": 33.96,
+   "approx": true
+  },
+  "lunge_swing": {
+   "yt": "7RtvxKtXBao",
+   "title": "Rump Shaker",
+   "artist": "Wreckx-N-Effect",
+   "channel": "Wreckx-N-Effect - Topic",
+   "bpm": 103,
+   "beat": 43.28,
+   "approx": true
+  },
+  "toprock_open": {
+   "yt": "gLjXWiZVCrs",
+   "title": "Give It Up Or Turnit A Loose (In The Jungle Groove)",
+   "artist": "James Brown",
+   "channel": "James Brown - Topic",
+   "bpm": 115,
+   "beat": 290.0,
+   "approx": true
+  },
+  "toprock_kicks": {
+   "yt": "gLjXWiZVCrs",
+   "title": "Give It Up Or Turnit A Loose (In The Jungle Groove)",
+   "artist": "James Brown",
+   "channel": "James Brown - Topic",
+   "bpm": 115,
+   "beat": 298.35,
+   "approx": true
+  },
+  "toprock_drop": {
+   "yt": "gLjXWiZVCrs",
+   "title": "Give It Up Or Turnit A Loose (In The Jungle Groove)",
+   "artist": "James Brown",
+   "channel": "James Brown - Topic",
+   "bpm": 115,
+   "beat": 306.7,
+   "approx": true
+  },
+  "krump_swing": {
+   "yt": "fGx6K90TmCI",
+   "title": "X Gon' Give It To Ya",
+   "artist": "DMX",
+   "channel": "DMX",
+   "bpm": 95,
+   "beat": 27.0,
+   "approx": true
+  },
+  "krump_stomp": {
+   "yt": "fGx6K90TmCI",
+   "title": "X Gon' Give It To Ya",
+   "artist": "DMX",
+   "channel": "DMX",
+   "bpm": 95,
+   "beat": 37.11,
+   "approx": true
+  },
+  "jazz_leap": {
+   "yt": "TUVcZfQe-Kw",
+   "title": "Levitating",
+   "artist": "Dua Lipa ft. DaBaby",
+   "channel": "Dua Lipa",
+   "bpm": 103,
+   "beat": 24.0,
+   "approx": true
+  }
+ }
+}

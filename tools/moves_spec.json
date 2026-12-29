@@ -1,0 +1,92 @@
+{
+ "about": "Where each game move comes from. Run tools/extract_poses.py on each video first (tracks in /src), then tools/build_moves.py tools/moves_spec.json --out web/game/moves.json",
+ "sources": {
+  "cardio": {
+   "track": "/src/cardio5min.npz",
+   "title": "5minute Fat Burning Cardio Workout (무조건 감량보장! 5분 전신 유산소운동)",
+   "author": "심으뜸의 마이너스 라이프 (Sim Eudeum, MINUS LIFE), YouTube",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%EB%AC%B4%EC%A1%B0%EA%B1%B4_%EA%B0%90%EB%9F%89%EB%B3%B4%EC%9E%A5!_5%EB%B6%84_%EC%A0%84%EC%8B%A0_%EC%9C%A0%EC%82%B0%EC%86%8C%EC%9A%B4%EB%8F%99_5minute_Fat_Burning_Cardio_Workout.webm"
+  },
+  "sandburg": {
+   "track": "/src/jumpingjacks_sandburg.npz",
+   "title": "Jumping Jacks",
+   "author": "Paul Sandburg Fitness, YouTube",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jumping_Jacks-GcfADxQr0kI.webm"
+  }
+ },
+ "moves": [
+  {
+   "id": "jacks",
+   "label": "Jumping jacks",
+   "source": "cardio",
+   "start": 18,
+   "end": 62,
+   "impact": "high",
+   "cues": "Jump the feet wide and clap the hands overhead, then back together."
+  },
+  {
+   "id": "jacks_paul",
+   "label": "Power jacks",
+   "source": "sandburg",
+   "start": 1,
+   "end": 38.5,
+   "impact": "high",
+   "cues": "Big jumping jacks: arms all the way up, feet wide."
+  },
+  {
+   "id": "cross_jacks",
+   "label": "Crossover jacks",
+   "source": "cardio",
+   "start": 74,
+   "end": 118,
+   "impact": "high",
+   "cues": "Jump out with the arms wide, then jump in crossing the arms and the feet; swap which one is in front."
+  },
+  {
+   "id": "boxing_squat",
+   "label": "Boxing squat",
+   "source": "cardio",
+   "start": 128,
+   "end": 184,
+   "impact": "medium",
+   "min_period": 1.2,
+   "cues": "Hands up in a boxing guard; sit into a squat and stand up again."
+  },
+  {
+   "id": "skier_jacks",
+   "label": "Skier jacks",
+   "source": "cardio",
+   "start": 202,
+   "end": 236,
+   "impact": "high",
+   "cues": "Jump the feet front and back like skiing, the opposite arm swings forward."
+  },
+  {
+   "id": "stand",
+   "label": "Stand",
+   "source": "cardio",
+   "static": true,
+   "start": 12,
+   "end": 17.5,
+   "hidden": true
+  },
+  {
+   "id": "arm_jacks",
+   "label": "Arm jacks",
+   "upper": "jacks",
+   "lower": "stand",
+   "impact": "low",
+   "cues": "No jumping: stand tall and sweep the arms up and down."
+  },
+  {
+   "id": "skier_arms",
+   "label": "Skier arms",
+   "upper": "skier_jacks",
+   "lower": "stand",
+   "impact": "low",
+   "cues": "Stand still and swing the arms forward and back."
+  }
+ ]
+}

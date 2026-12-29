@@ -1,0 +1,12 @@
+[server]
+port = 8520
+address = "0.0.0.0"
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#ff9f1a"

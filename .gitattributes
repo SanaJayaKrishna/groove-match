@@ -1,0 +1,9 @@
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.glb binary
+*.vrm binary
+*.fbx binary
+*.wasm binary
+*.png binary
+*.jpg binary

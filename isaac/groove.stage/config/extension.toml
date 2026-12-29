@@ -1,0 +1,30 @@
+[package]
+version = "0.1.0"
+title = "Groove Match stage (RTX renderer for the dance game)"
+description = "Renders the Groove Match dance game in Isaac Sim: a concert stage, the player's avatar driven by the live pose, the dance guide, physics confetti and balloons; streamed to the game page over WebRTC."
+category = "Simulation"
+keywords = ["dance", "game", "avatar", "pose", "livestream"]
+authors = ["Avatar POC"]
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.usd" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.asset_converter" = {}
+"omni.physx" = {}
+"omni.timeline" = {}
+
+[[python.module]]
+name = "groove.stage"
+
+[settings]
+# where the pose server is (same host): poses (SSE), the step library and the avatar files
+exts."groove.stage".pose_base = "http://127.0.0.1:8522"
+# the game page sends its state here (and asks for /status)
+exts."groove.stage".control_port = 8640
+# a second, local-only port that runs Python in Kit (debugging); 0 = off
+exts."groove.stage".dev_port = 0
+# where converted avatars and downloads go
+exts."groove.stage".cache_dir = "/workspace/groove_kit/cache"
+# draw the guide this far ahead of the server clock (seconds): the video reaches the player that much later
+exts."groove.stage".stream_lead_s = 0.12

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Match · Hook Rush</title>
+<link rel="stylesheet" href="game.css">
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+</head>
+<body>
+<video id="isaacVideo" autoplay playsinline muted></video>
+<audio id="isaacAudio"></audio>
+<canvas id="scene"></canvas>
+<!-- avatar "None": the camera picture with the estimated pose on the right two thirds (the guide on the left third) -->
+<div id="splitCam" class="hidden"><div id="camFrame"><img id="camBig" alt="camera"><canvas id="camPose"></canvas></div></div>
+<div id="flash"></div>
+<div id="edge"></div>
+
+<!-- in the round -->
+<div id="hud" class="hidden">
+  <div id="scoreBox"><div class="lbl">SCORE</div><div id="score">0</div><div id="mult" class="mult">×1</div><div id="tierChip">EASY ×1</div></div>
+  <div id="ladder"><div class="rung" data-t="4">HEAVY<small>×3</small></div><div class="rung" data-t="3">HARD<small>×2</small></div><div class="rung" data-t="2">MEDIUM<small>×1.5</small></div><div class="rung" data-t="1">EASY<small>×1</small></div></div>
+  <div id="starbar"><div id="starfill"></div>
+    <span class="mk" style="left:50%"><i>★</i></span><span class="mk" style="left:70%"><i>★</i></span><span class="mk" style="left:85%"><i>★</i></span>
+  </div>
+  <div id="rightBox">
+    <div id="timer"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="track"/><circle id="timerArc" cx="50" cy="50" r="44" class="arc"/></svg><span id="timerTxt">30</span></div>
+    <div id="combo"><b id="comboN">0</b><small>COMBO</small></div>
+  </div>
+  <div id="moveBox"><div id="hookNo"></div><div id="moveName">—</div><div id="moveRef"></div><div id="hookBar"><i id="hookFill"></i></div><div id="moveCue"></div><div id="nextMove"></div></div>
+  <div id="tierBanner" class="hidden"></div>
+  <div id="lane"><div id="laneNow"></div><div id="cards"></div></div>
+  <div id="judges"></div>
+  <div id="bigCount"></div>
+  <div id="lost" class="hidden">Come back into view!</div>
+  <!-- the music player: equalizer, the song (or the game's own music) and the step -->
+  <div id="np" class="glass"><canvas id="eq" width="200" height="64"></canvas>
+    <div class="npText"><div id="npTitle">—</div><div id="npSub"></div><div class="npBar"><i id="npFill"></i></div></div></div>
+</div>
+
+<!-- the step's song: YouTube's own player, small but visible (YouTube's terms), fading when the song changes -->
+<div id="ytBox"><div id="ytDecks"></div><div id="ytCap"></div></div>
+<div id="pipBox"><img id="pip" alt="camera"><canvas id="pipPose"></canvas></div>
+
+<!-- menu -->
+<div id="menu" class="screen hidden">
+  <div class="logo"><span class="g1">GROOVE</span><span class="g2">MATCH</span></div>
+  <div class="sub">Dance the hook steps. Nail one and the next gets harder: <b class="t1">EASY</b> → <b class="t2">MEDIUM</b> → <b class="t3">HARD</b> → <b class="t4">HEAVY</b></div>
+  <div id="profile" class="glass"></div>
+  <div id="carousel"></div>
+  <div id="menuHint" class="hint"></div>
+  <div id="settings" class="glass small"></div>
+  <div id="libStrip" class="glass hidden"></div>
+</div>
+
+<!-- the player's dance library: every round's videos (camera, camera with the pose, avatar); delete keeps the score -->
+<div id="library" class="screen hidden">
+  <div class="title">My dances</div>
+  <div id="libSub" class="sub"></div>
+  <div id="libBody" class="glass"><div id="libList"></div>
+    <div id="libView"><div id="libTabs"></div><video id="libVideo" controls autoplay playsinline></video>
+      <div id="libBottom"><div id="libInfo"></div><div id="libYt"></div></div></div></div>
+  <div class="hint"><button id="libClose">Close <small>Esc</small></button></div>
+</div>
+
+<!-- get ready -->
+<div id="ready" class="screen hidden">
+  <div id="readyTitle" class="title">Get ready</div>
+  <div id="readyRoutine" class="sub"></div>
+  <ul id="checks"></ul>
+  <div id="readyHint" class="hint big">Raise <b>both hands</b> to start</div>
+  <div class="hint">or press <b>Enter</b> · <b>Esc</b> back to the menu</div>
+</div>
+
+<!-- results -->
+<div id="results" class="screen hidden">
+  <div id="resBanner" class="banner">WORKOUT COMPLETE!</div>
+  <div id="resPanel" class="glass">
+    <div id="resRoutine"></div>
+    <div id="resStars"><i>★</i><i>★</i><i>★</i></div>
+    <div id="resScore">0</div>
+    <div id="resGrade"></div>
+    <div id="resBest" class="ribbon hidden">NEW PERSONAL BEST!</div>
+    <div id="resStats"></div>
+    <div id="resPath"></div>
+    <div id="resSteps"></div>
+    <div id="resXp"><div class="xpTop"><span id="resLevel"></span><span id="resXpTxt"></span></div><div class="xpBar"><div id="resXpFill"></div></div></div>
+    <div id="resBadges"></div>
+    <div id="resGoal"></div>
+    <div id="resCredit"></div>
+    <div id="resBottom"><div id="resBoard"></div>
+      <div id="resVideoBox"><div id="resTabs"></div><video id="resVideo" class="hidden" muted loop playsinline></video><div id="resVideoCap"></div></div></div>
+    <div id="resButtons" class="hidden">
+      <button id="btnMenu">◀ Menu <small>left hand</small></button>
+      <button id="btnAgain" class="primary">↻ Play again <small>both hands</small></button>
+      <button id="btnNext">Next ▶ <small>right hand</small></button>
+      <button data-next-player>👤 Next player <small>Play page</small></button>
+    </div>
+  </div>
+</div>
+
+<!-- hand gesture meters -->
+<div id="handL" class="handMeter hidden"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="track"/><circle cx="50" cy="50" r="44" class="arc"/></svg><span>✋</span></div>
+<div id="handR" class="handMeter hidden"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="track"/><circle cx="50" cy="50" r="44" class="arc"/></svg><span>✋</span></div>
+<div id="handBoth" class="handMeter both hidden"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="track"/><circle cx="50" cy="50" r="44" class="arc"/></svg><span>🙌</span></div>
+
+<!-- step book -->
+<div id="book" class="screen hidden">
+  <div class="title">Step book</div>
+  <div class="sub">Every step in the game. Dance a step at 60% to learn it, 85% to master it.</div>
+  <div id="bookList" class="glass"></div>
+  <div class="hint"><button id="bookClose">Close <small>Esc · both hands</small></button></div>
+</div>
+
+<div id="gate" class="screen"><div class="logo"><span class="g1">GROOVE</span><span class="g2">MATCH</span></div>
+  <div id="gateMsg" class="hint big">Loading…</div></div>
+<canvas id="confetti"></canvas>
+<div id="toast"></div>
+<script type="module" src="game.js"></script>
+</body></html>

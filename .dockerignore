@@ -1,0 +1,9 @@
+.git
+data
+web/avatars/*.glb
+web/avatars/*.vrm
+web/avatars/*.fbx
+web/vendor/ov-web-rtc
+**/__pycache__
+*.pyc
+pc

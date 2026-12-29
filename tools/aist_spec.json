@@ -1,0 +1,195 @@
+{
+  "about": "AIST++ basic moves used in the game (tools/aist_moves.py). aist: genre code + choreography; bpm: the tempo the game plays it at (the clips span 80-130 BPM, house 110-135); tier 1 easy .. 4 heavy.",
+  "moves": [
+    {
+      "id": "pop_groove",
+      "aist": "PO_ch01",
+      "label": "Popping groove",
+      "tier": 1,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "low",
+      "cues": "Upper-body popping: sharp arm hits on the beat, legs relaxed."
+    },
+    {
+      "id": "lock_point",
+      "aist": "LO_ch03",
+      "label": "Locking point",
+      "tier": 1,
+      "bpm": 108,
+      "style": "funk",
+      "impact": "low",
+      "cues": "Locking: point out with a straight arm, freeze, and snap back."
+    },
+    {
+      "id": "house_jack",
+      "aist": "HO_ch07",
+      "label": "House jack",
+      "tier": 3,
+      "bpm": 122,
+      "style": "house",
+      "impact": "medium",
+      "cues": "House: ride the beat with the chest (the jack) and quick light feet."
+    },
+    {
+      "id": "jazz_groove",
+      "aist": "JS_ch08",
+      "label": "Street jazz groove",
+      "tier": 2,
+      "bpm": 104,
+      "style": "pop",
+      "impact": "medium",
+      "cues": "Street jazz: step and sway with the arms flowing."
+    },
+    {
+      "id": "la_bounce",
+      "aist": "LH_ch03",
+      "label": "LA hip-hop bounce",
+      "tier": 2,
+      "bpm": 96,
+      "style": "hiphop",
+      "impact": "medium",
+      "cues": "LA style: bounce in the knees, arms swinging with the groove."
+    },
+    {
+      "id": "hiphop_kick",
+      "aist": "MH_ch10",
+      "label": "Hip-hop kick & cross",
+      "tier": 3,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Kick out, cross the leg over, arms opening wide."
+    },
+    {
+      "id": "lock_kick",
+      "aist": "LO_ch10",
+      "label": "Locking point & kick",
+      "tier": 3,
+      "bpm": 108,
+      "style": "funk",
+      "impact": "high",
+      "cues": "Locking: wide arm points with a kick, then lock it in."
+    },
+    {
+      "id": "toprock_open",
+      "aist": "BR_ch03",
+      "label": "Toprock: open arms",
+      "tier": 3,
+      "bpm": 110,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Break-dance toprock: step across and throw the arms open."
+    },
+    {
+      "id": "krump_swing",
+      "aist": "KR_ch08",
+      "label": "Krump arm swing",
+      "tier": 3,
+      "bpm": 96,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Krump: heavy arm swings and chest pops, stay grounded and strong."
+    },
+    {
+      "id": "la_step",
+      "aist": "LH_ch01",
+      "label": "LA hip-hop step",
+      "tier": 3,
+      "bpm": 96,
+      "style": "hiphop",
+      "impact": "medium",
+      "cues": "LA style: step out, arms reaching, keep the bounce."
+    },
+    {
+      "id": "hiphop_reach",
+      "aist": "MH_ch06",
+      "label": "Hip-hop bounce & reach",
+      "tier": 3,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "medium",
+      "cues": "Bounce and reach the arms up and out on the beat."
+    },
+    {
+      "id": "cross_kicks",
+      "aist": "MH_ch01",
+      "label": "Cross-step kicks",
+      "tier": 4,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Fast cross-steps and kicks, arms swinging hard."
+    },
+    {
+      "id": "hiphop_footwork",
+      "aist": "MH_ch09",
+      "label": "Hip-hop footwork",
+      "tier": 4,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Quick footwork across the floor; arms follow the feet."
+    },
+    {
+      "id": "toprock_kicks",
+      "aist": "BR_ch02",
+      "label": "Toprock kicks",
+      "tier": 4,
+      "bpm": 110,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Toprock with kicks out front and quick crosses."
+    },
+    {
+      "id": "toprock_drop",
+      "aist": "BR_ch06",
+      "label": "Toprock swing & drop",
+      "tier": 4,
+      "bpm": 110,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Big toprock swings, dipping low and coming back up."
+    },
+    {
+      "id": "krump_stomp",
+      "aist": "KR_ch05",
+      "label": "Krump stomp & swing",
+      "tier": 4,
+      "bpm": 96,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Krump: stomp, swing the arms through, chest pop. Heavy and strong."
+    },
+    {
+      "id": "lock_jump",
+      "aist": "LO_ch08",
+      "label": "Locking jump",
+      "tier": 4,
+      "bpm": 108,
+      "style": "funk",
+      "impact": "high",
+      "cues": "Locking with a jump: point, kick, hop and freeze."
+    },
+    {
+      "id": "lunge_swing",
+      "aist": "MH_ch05",
+      "label": "Lunge & swing",
+      "tier": 4,
+      "bpm": 100,
+      "style": "hiphop",
+      "impact": "high",
+      "cues": "Deep lunges to the side with full arm swings."
+    },
+    {
+      "id": "jazz_leap",
+      "aist": "JB_ch05",
+      "label": "Jazz leap",
+      "tier": 4,
+      "bpm": 104,
+      "style": "pop",
+      "impact": "high",
+      "cues": "Ballet-jazz: prepare, leap, land softly and turn out."
+    }
+  ]
+}
